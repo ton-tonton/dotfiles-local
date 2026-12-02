@@ -10,6 +10,7 @@
   wta = worktree add
   wtr = worktree remove
   wtl = worktree list
+  dn = -c delta.line-numbers=false diff  # diff without line numbers, easy to copy
 [interactive]
   diffFilter = delta --color-only
 [delta]
