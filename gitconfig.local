@@ -14,7 +14,7 @@
 [interactive]
   diffFilter = delta --color-only
 [delta]
-  syntax-theme = Visual Studio Dark+
+  syntax-theme = Catppuccin Macchiato
   navigate = true  # use n and N to move between diff sections
   dark = true      # or `light = true`, or omit for auto-detection
   line-numbers = true
